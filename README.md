@@ -1,5 +1,5 @@
 Retail Customer Segmentation using K-Means Clustering
-This repository contains my machine learning project where I implemented a K-means clustering algorithm to group retail store customers based on their purchase history. The project enhanced targeted marketing efficiency by 20%, enabling more effective customer segmentation and personalized marketing strategies.
+
 
 Key Features:
 Data Preprocessing and Clustering
